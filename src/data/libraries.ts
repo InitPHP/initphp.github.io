@@ -90,7 +90,7 @@ export const libraries: Library[] = [
       'Fast, framework-agnostic PSR-7 HTTP router for PHP 8.2+: route groups (prefix, domain, port, IP), middleware, dependency injection, named routes and URL generation, static file links and route caching.',
     php: '8.2+',
     phpConstraint: '^8.2',
-    version: '5.0.0',
+    version: '6.0.0',
     released: '2026-11-29',
     stars: 3,
     category: 'http',
